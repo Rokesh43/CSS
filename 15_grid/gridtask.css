@@ -1,0 +1,130 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.outer{
+    height: 100vh;
+    display: grid;
+    grid-template-columns: 50% 50%;
+    grid-template-rows: 100px calc(100vh - 200px) 100px;
+}
+.outer>nav{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+nav>ul{
+    display: flex;
+    gap: 20px;
+    
+}
+nav>h1{
+    text-transform: capitalize;
+    animation:movingText 2s ease-in infinite;
+    
+}
+nav>ul>li{
+    list-style: none;
+   
+    font-weight: bold;
+    text-transform: uppercase;
+    position: relative;
+
+}
+ul>li::after{
+    position: absolute;
+    height: 2px;
+    width: 100%;
+    background-color: skyblue;
+}
+.outer>#left{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.outer>#left>img{
+    height: 60%;
+
+}
+.outer>#right{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    padding-left: 20px;
+    gap: 20px;
+}
+#right>h1{
+    text-transform: uppercase;
+    animation: text 5s steps(30) infinite;
+    white-space: nowrap;
+    overflow: hidden;
+    border-right: 1px solid black;
+    
+
+}
+#right>p{
+    animation:movingText 2s ease-in infinite;
+}
+#right>button{
+    padding: 10px;
+    border-radius: 10px;
+    background-color: skyblue;
+    width: 150px;
+    text-transform: uppercase;
+
+}
+.outer>footer{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.outer>.box{
+    border-right: 1px solid black ;
+}
+.outer>#box1{
+    grid-column: span 2;
+   background: linear-gradient(to top,white,skyblue);
+}
+.outer>#box4{
+    grid-column: span 2;
+    background: linear-gradient(to top,skyblue,white);
+}
+
+
+@keyframes movingText {
+    0%{
+        transform: translateY(50px);
+        opacity: 0;
+    }
+    20%{
+        transform: translate(0);
+        opacity: 1;
+    }
+    80%{
+        transform: translate(0);
+        opacity: 1;
+    }
+    100%{
+        transform: translateY(-50px);
+        opacity: 0;
+    }
+    
+}
+
+@keyframes text {
+    0%{
+        width: 0;
+
+    }
+    50%{
+        width: 38ch;
+
+    }
+    100%{
+        width: 0;
+
+    }
+    
+}

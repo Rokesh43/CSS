@@ -1,0 +1,104 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+nav{
+    height: 80px;
+    background-color: skyblue;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+nav>ul{
+    display: flex;
+    gap: 20px;
+
+}
+nav>ul>li{
+    list-style: none;
+    text-transform: uppercase;
+    font-weight: bold;
+}
+header{
+    height: 200px;
+    background-color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+header>h1{
+    color: white;
+}
+main{
+    height: 300px;
+    background-color: #f4f4f4;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+   
+}
+
+.card{
+    height: 200px;
+    width: 350px;
+    background-color: white;
+    box-shadow: 2px 3px 6px black;
+     border-radius: 20px;
+}
+footer{
+    height: 100px;
+    background-color: skyblue;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+footer>h2{
+    color: white;
+    text-transform: uppercase;
+}
+@media (max-width:700px){ 
+    
+    header{
+        background-color: red;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        
+    }
+    header>h1{
+        color: black;
+        
+    }
+    main{
+        height: 500px;
+        flex-direction: column;
+    }
+    
+}
+@media (max-width:500px) {
+    nav{
+        height: 180px;
+    }
+    nav>ul{
+        flex-direction: column;
+    }
+    
+}
+@media (min-width:500px) and (max-width:800px) {
+    footer>h2{
+        color: green;
+    }
+    
+}
+@media (max-width:400px) {
+    nav{
+        height: 100vh;
+        flex-direction: column;
+        justify-content: center;
+    }
+    nav>h2{
+        opacity: 0;
+    }
+    
+}

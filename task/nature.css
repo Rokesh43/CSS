@@ -1,0 +1,91 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+nav{
+    background-color: black;
+    display: flex;
+    justify-content: flex-end;
+    color: white;
+    height: 90px;
+
+}
+nav > ul{
+    display: flex;
+    gap: 30px;
+    align-items: center;
+    text-transform: uppercase;
+    font-weight: bold;
+    list-style: none;
+    letter-spacing: 2px;
+    cursor: pointer;
+}
+nav > ul >li:hover{
+    color: blue;
+}
+main{
+    background-color: lightsteelblue;
+    height: 250px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: azure;
+    text-shadow: 2px 2px 3px black;
+    gap: 20px;
+}
+main > button{
+    padding: 10px;
+    background-color: brown;
+    width: 150px;
+    border-radius: 10px;
+    color: azure;
+    cursor: pointer;
+}
+main > button:hover{
+    background-color: black;
+}
+main > h1{
+    text-transform: capitalize;
+    letter-spacing: 2px;
+    cursor: pointer;
+}
+main > h1:hover{
+    color: black;
+}
+main > p:hover{
+    color: black;
+}
+
+section{
+   background-color: orangered;
+   height:calc(100vh - 340px);
+   display: flex;
+   justify-content: space-around;
+   align-items: center;
+}
+section >.card{
+    height: 250px;
+    background-color: white;
+    width: 300px;
+    border-radius: 10px;
+    box-shadow: 3px 3px 5px black;
+    overflow: hidden;
+    
+}
+section > .card >h2{
+    text-align: center;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+section >.card>p{
+    text-align: center;
+    margin-top: 10px;
+}
+section>.card>img{
+    height: 150px;
+    
+    width: 300px;
+
+}

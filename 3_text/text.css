@@ -1,0 +1,15 @@
+h1{
+    color: tomato;
+    text-align: center;
+    text-transform: capitalize;
+    letter-spacing: 5px;
+    text-decoration: underline;
+    text-shadow: 10px 5px 5px tomato;
+}
+p{
+    font-size: 20px;
+    text-align: justify;
+    word-spacing: 5px;
+    text-indent: 100px;
+    line-height: 1.5em;
+}

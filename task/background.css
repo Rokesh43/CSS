@@ -1,0 +1,29 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.hero{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    color: white;
+    text-transform: uppercase;
+    font-size: 55px;
+    background-attachment: fixed;
+}
+#ironman{
+    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRrRsqIDyC_V_Cf_p53fU_76igYhah04ERD3g&s);
+}
+#captain{
+    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRG_vcp30E2fFGMxOBZfioXd06goHXF9dTOUA&s);
+}
+#spider{
+    background-image: url(https://wallpapers.com/images/hd/spiderman-pfp-with-captain-america-s-shield-2ue426hprvzvjqfy.jpg);
+}
+#Hulk{
+    background-image: url(https://w0.peakpx.com/wallpaper/474/939/HD-wallpaper-bruce-banner-the-hulk-movie-film-mark-ruffalo-the-avengers-the-hulk-actor-captain-america-civil-war-avengers-age-of-ultron-bruce-banner.jpg);
+}

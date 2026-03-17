@@ -1,0 +1,36 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+nav{
+    background-color: crimson;
+    height: 90px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    color: whitesmoke;
+}
+nav>h2{
+    text-transform:capitalize;
+    letter-spacing: 2px;
+    cursor: pointer;
+}
+nav>h2:hover{
+    color: black;
+}
+nav>ul{
+    display: flex;
+    gap: 20px;
+}
+nav>ul>li{
+    list-style: none;
+    text-transform: uppercase;
+    font-weight: bold;
+    letter-spacing: 2px;
+    cursor: pointer;
+
+}
+nav>ul>li:hover{
+    color: black;
+}

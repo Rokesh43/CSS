@@ -1,0 +1,47 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+
+}
+.card1{
+    height: 700px;
+    width: 400px;
+    background-color: beige;
+    border-radius: 20px;
+   margin: 20px auto;
+   text-align: center;
+   
+    
+    
+}
+.card1 > .img{
+   height: 200px;
+   margin-top: 10px;
+    
+    
+}
+.card1> .h1,h3,p{
+    text-align: center;
+    text-shadow: 2px 2px 3px black;   
+}
+.card2{
+    padding: 20px 40px;
+}
+
+.btn{
+    display: block;
+    width: 100%;
+    margin-bottom: 20px;
+    padding: 10px;
+    border-radius: 20px;
+    background-color: black;
+    color: white;
+    cursor: pointer;
+    box-shadow: 2px 2px 3px black;
+}
+.card2 > .btn:hover{
+    background-color: brown;
+    border: 2px solid white;
+}
+

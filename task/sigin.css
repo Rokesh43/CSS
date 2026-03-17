@@ -1,0 +1,119 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.outer{
+    height: 100vh;
+    background: linear-gradient(black, red,black);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.outer>.inner{
+    width: 80%;
+    height: 80%;
+   background: linear-gradient(white, white,white,white, black);
+   border-radius: 20px;
+   display: flex;
+   flex-direction: column;
+   justify-content: space-around;
+   
+}
+nav{
+    height: 90px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+      
+}
+nav>div{
+    display: flex;
+}
+nav>div>img{
+    width: 20px;
+    height: 20px;
+}
+nav>div>p{
+    text-transform: capitalize;
+    font-size: 18px;
+    font-weight: lighter;
+}
+nav>ul{
+    display: flex;
+    gap: 20px;
+}
+nav>ul>li{
+    list-style: none;
+    text-transform: uppercase;
+    font-weight: bold;
+    font-size: 20px;
+}
+nav>ul>li:hover{
+    color: red;
+}
+nav>div>button{
+    width: 80px;
+    padding: 10px;
+    border-radius: 10px;
+    margin-right: 10px;
+  
+}
+nav>div>button:hover{
+    color: red;
+    transform: scale(1.05);
+}
+nav>div>#sigin{
+    background-color: rgb(47, 102, 72);
+}
+main{
+    display: flex;
+    height: 500px;
+   
+}
+.right{
+    flex-basis: 50%;
+    padding: 50px;
+
+}
+.right>h1{
+    text-transform: capitalize;  
+}
+.right>p{
+    text-align: justify;
+    margin-top: 20px;
+    font-size: 20px;
+}
+.right>input{
+    margin-top: 10px;
+    padding: 10px;
+    width: 280px;
+}
+.right>button{
+    padding: 10px;
+    width: 100px;
+    text-transform: uppercase;
+    background-color:rgb(66, 134, 90);
+    border-radius: 10px;
+}
+.left{
+    flex-basis: 50%;
+    padding: 50px;
+    display: flex;
+    justify-content: center;   
+}
+.left>img{
+    height: 70%;
+}
+.right>.icon{
+    display: flex;
+    justify-content: space-around;
+    gap: 30px;
+    width: 380px;
+}
+.right>.icon>img{
+    width: 50px;
+    height: 40px;
+    margin-top: 30px;
+    
+}

@@ -1,0 +1,28 @@
+*{
+    margin: o;
+    padding: 0;
+    box-sizing: border-box;
+}
+.inner{
+    width:700px;
+    height: 600px;
+    border: 2px solid red;
+
+    display: flex;
+
+    /*flex-direction: row-reverse;
+    flex-direction: column-reverse;
+    justify-content: center;
+    justify-content: space-between;*/
+
+    justify-content: center;
+    gap: 10px;
+
+    align-items: center;
+    
+}
+.inner >.box{
+    height: 80px;
+    width: 90px;
+    border: 2px  solid black;
+}

@@ -1,0 +1,34 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.outer{
+    height: 100vh;
+    background-color: skyblue;
+    display: flex;
+
+    align-items: center;
+    gap: 20px;
+
+    overflow: auto;
+    
+}
+.card>img{
+    box-shadow: 3px 3px 3px black;
+    height: 250px;
+    cursor: pointer;
+    border-radius: 15px;
+    transition: all 0.2s ease-in;
+    
+
+    
+    
+}
+img:hover{
+    
+    transform: scale(1.5);
+}
+::-webkit-scrollbar{
+    display: none;
+}

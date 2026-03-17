@@ -1,0 +1,25 @@
+/*1.Tag Name*/
+header{
+    color: red;
+}
+/*2.Class Name (.)*/
+
+.topic{
+    background-color: bisque;
+    color: white;
+}
+/*3.id name*/
+#paragraph1{
+    color: green;
+}
+
+/*4.Universal name*/
+*{
+    padding: 0px;
+    margin: 0px;
+    background-color: antiquewhite;
+}
+/*5.Grouping*/
+h2,h3{
+    color: blue;
+}

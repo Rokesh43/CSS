@@ -1,0 +1,72 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+
+}
+.outer{
+    height: 100vh;
+}
+.outer>.orange{
+    height: 33.3%;
+    background-color: orange;
+}
+.outer>.white{
+    height: 33.3%;
+    background-color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+.outer>.green{
+    height: 33.3%;
+    background-color: green;
+}
+.white>img{
+    height: 240px;
+    animation: circle 2s linear infinite ;
+    
+}
+
+@keyframes circle {
+    from{
+
+    }
+    to{
+        transform: rotate(360deg);
+        border-radius: 250px;
+    }
+    
+}
+.outer2{
+    height: 100vh;
+    background-color: orange;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.bigcircle{
+    height: 400px;
+    width: 400px;
+    border:2px solid white;
+    border-radius: 50%;
+    animation: orbit 2s linear infinite;
+}
+.scircle{
+    height: 100px;
+    width: 100px;
+    border: 3px solid black;
+    border-radius: 50%;
+
+}
+@keyframes orbit {
+    from{
+
+    }
+    to{
+        transform: rotate(360deg);
+        border: 2px solid red;
+    }
+    
+}

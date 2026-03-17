@@ -1,0 +1,42 @@
+.box1{
+    background-color: beige;
+
+}
+.box1 > p{
+    text-align: center;
+    text-transform: capitalize;
+    letter-spacing: 3px;
+    color: blue;
+}
+.box1 > button{
+    background-color: black;
+    color: white;
+    cursor: pointer;
+}
+.box1 > button:hover{
+    background-color: blueviolet;
+    color: green;
+}
+.box1 > button:active{
+    background-color: green;
+}
+.box1 > ol >li:nth-child(2){
+    color: red;
+}
+.box1 > ol > li:nth-child(1){
+    color: blueviolet;
+}
+.box1 > h1::after{
+    content: "***";
+    color: red;
+}
+.box1 > h1::before{
+    content: "@@@";
+    color: yellow;
+}
+.box1 > p::selection{
+    background-color: green;
+}
+.box1 > ol > li::marker{
+    background-color: green;
+}

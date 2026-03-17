@@ -1,0 +1,141 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.outer{
+    height: 100vh;
+    
+    
+}
+.outer>h1{
+    text-align: center;
+    margin-top: 15px;
+    margin-bottom: 50px;
+}
+.outer>.card1{
+    width: 300px;
+    border: 2px;
+    background-color: white;
+    box-shadow: 3px 3px 5px black;
+    border-radius: 10px;
+    margin: 30px;
+    display: inline-block;
+    padding: 20px;
+    
+}
+.card1>h1{
+    text-transform: uppercase;
+    margin-bottom: 10px;
+    text-align: center;
+}
+.card1>h2{
+    text-align: center;
+    margin-top: 15px;
+    margin-bottom: 15px;
+}
+.card1>button{
+    width: 100%;
+    background-color: blue;
+    color: white;
+    padding: 10px;
+    border-radius: 10px;
+    cursor: pointer;
+
+}
+.card1>button:hover{
+    background-color: blueviolet;
+}
+.outer>.card2{
+    width: 300px;
+    border: 2px;
+    background-color: white;
+    box-shadow: 3px 3px 5px black;
+    border-radius: 10px;
+    margin: 30px;
+    display: inline-block;
+    padding: 20px;
+    
+}
+.card2>h1{
+    text-transform: uppercase;
+    margin-bottom: 10px;
+    text-align: center;
+}
+.card2>h2{
+    text-align: center;
+    margin-top: 15px;
+    margin-bottom: 15px;
+}
+.card2>button{
+    width: 100%;
+    background-color: blue;
+    color: white;
+    padding: 10px;
+    border-radius: 10px;
+
+}
+.outer>.card3{
+    width: 300px;
+    border: 2px;
+    background-color: white;
+    box-shadow: 3px 3px 5px black;
+    border-radius: 10px;
+    margin: 30px;
+    display: inline-block;
+    padding: 20px;
+    
+}
+.card3>h1{
+    text-transform: uppercase;
+    margin-bottom: 10px;
+    text-align: center;
+}
+.card3>h2{
+    text-align: center;
+    margin-top: 15px;
+    margin-bottom: 15px;
+}
+.card3>button{
+    width: 100%;
+    background-color: blue;
+    color: white;
+    padding: 10px;
+    border-radius: 10px;
+
+}
+.outer>.card4{
+    width: 300px;
+    border: 2px;
+    background-color: white;
+    box-shadow: 3px 3px 5px black;
+    border-radius: 10px;
+    margin: 30px;
+    display: inline-block;
+    padding: 20px;
+    
+}
+.card4>h1{
+    text-transform: uppercase;
+    margin-bottom: 10px;
+    text-align: center;
+}
+.card4>h2{
+    text-align: center;
+    margin-top: 15px;
+    margin-bottom: 15px;
+}
+.card4>button{
+    width: 100%;
+    background-color: blue;
+    color: white;
+    padding: 10px;
+    border-radius: 10px;
+
+}
+.p{
+    text-align: justify;
+}
+
+
+
